@@ -1,0 +1,11 @@
+CREATE TABLE IF NOT EXISTS task (
+    id          BIGINT AUTO_INCREMENT PRIMARY KEY,
+    title       VARCHAR(200)  NOT NULL,
+    description VARCHAR(2000),
+    priority    VARCHAR(20)   NOT NULL DEFAULT 'MEDIUM',
+    status      VARCHAR(20)   NOT NULL DEFAULT 'TODO',
+    tags        VARCHAR(500)  NOT NULL DEFAULT '',
+    created_at  TIMESTAMP     NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    updated_at  TIMESTAMP     NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    due_date    TIMESTAMP
+);
